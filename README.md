@@ -8,4 +8,4 @@
 - VS Code
 
 ## Author
-[Oluwaloseyi oluwatofunmi] — SKILL.SCH Cloud Lab
+Oluwaloseyi Oluwatofunmi — SKILL.SCH Cloud Lab
